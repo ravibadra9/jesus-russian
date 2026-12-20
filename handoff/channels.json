@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "voice_id": "e5WNhrdI30aXpS2RSGm1",
+    "highlight": "#FFE500",
+    "palette": "warm golden light, amber sky",
+    "music": "slow choir with bells",
+    "movements": [
+      "reveal",
+      "grow",
+      "up"
+    ],
+    "frame": "arch",
+    "persona": "Michael protects you and your home",
+    "start_topic": 1,
+    "logo_prompt": "a golden shield with angel wings, circular channel emblem, gold rim, warm golden light, amber sky, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 2,
+    "voice_id": "zbj5pYu7PWmTR3zNpMct",
+    "highlight": "#8FD3FF",
+    "palette": "pale blue dawn light, mist",
+    "music": "gentle piano arpeggios",
+    "movements": [
+      "breathe",
+      "rise",
+      "fly"
+    ],
+    "frame": "round",
+    "persona": "quiet comfort and calm",
+    "start_topic": 6,
+    "logo_prompt": "a white angel feather in a blue circle, circular channel emblem, gold rim, pale blue dawn light, mist, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 3,
+    "voice_id": "iiidtqDt9FBdT1vfBluA",
+    "highlight": "#FFB347",
+    "palette": "fresh sunrise, peach and orange",
+    "music": "warm strings",
+    "movements": [
+      "left",
+      "rise",
+      "up"
+    ],
+    "frame": "none",
+    "persona": "begin the day with prayer",
+    "start_topic": 11,
+    "logo_prompt": "a rising sun behind a cross, circular channel emblem, gold rim, fresh sunrise, peach and orange, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 4,
+    "voice_id": "OPJ9WmjvqcEYIDvbDo9T",
+    "highlight": "#C9A7FF",
+    "palette": "deep blue night, moonlight, candle glow",
+    "music": "soft ambient pad",
+    "movements": [
+      "rise",
+      "open",
+      "breathe"
+    ],
+    "frame": "oval",
+    "persona": "peace before sleep",
+    "start_topic": 16,
+    "logo_prompt": "a candle and crescent moon, circular channel emblem, gold rim, deep blue night, moonlight, candle glow, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 5,
+    "voice_id": "TgnhEILA8UwUqIMi20rp",
+    "highlight": "#9BE37A",
+    "palette": "cosy home light, honey and wood",
+    "music": "harp",
+    "movements": [
+      "zoom",
+      "grow",
+      "left"
+    ],
+    "frame": "photo frame",
+    "persona": "family, children and home",
+    "start_topic": 21,
+    "logo_prompt": "a small house under a white wing, circular channel emblem, gold rim, cosy home light, honey and wood, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 6,
+    "voice_id": "dvFCNGUlkyGZJN2MDRW0",
+    "highlight": "#FF7A5C",
+    "palette": "dramatic storm light, red and gold",
+    "music": "low drums with choir",
+    "movements": [
+      "reveal",
+      "right",
+      "grow"
+    ],
+    "frame": "arch",
+    "persona": "courage against fear",
+    "start_topic": 26,
+    "logo_prompt": "a silver sword with wings, circular channel emblem, gold rim, dramatic storm light, red and gold, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 7,
+    "voice_id": "S9EGwlCtMF7VXtENq79v",
+    "highlight": "#5CE1C6",
+    "palette": "bright soft daylight, turquoise sky",
+    "music": "flute and pad",
+    "movements": [
+      "fly",
+      "zoom",
+      "rise"
+    ],
+    "frame": "round",
+    "persona": "hope after hard days",
+    "start_topic": 31,
+    "logo_prompt": "a lantern with warm light, circular channel emblem, gold rim, bright soft daylight, turquoise sky, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 8,
+    "voice_id": "g222INstGYYclfCCjlPM",
+    "highlight": "#FFD27F",
+    "palette": "pastoral meadow, sunset",
+    "music": "cello and strings",
+    "movements": [
+      "right",
+      "arch",
+      "left"
+    ],
+    "frame": "arch",
+    "persona": "Jesus the shepherd walks with you",
+    "start_topic": 36,
+    "logo_prompt": "a shepherd staff and a lamb, circular channel emblem, gold rim, pastoral meadow, sunset, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 9,
+    "voice_id": "CmoLJ5IFIu3FQ1FZAYIK",
+    "highlight": "#FF9ECF",
+    "palette": "rose evening clouds",
+    "music": "slow female choir",
+    "movements": [
+      "up",
+      "breathe",
+      "reveal"
+    ],
+    "frame": "oval",
+    "persona": "shelter and intercession",
+    "start_topic": 41,
+    "logo_prompt": "a soft veil of light over a cross, circular channel emblem, gold rim, rose evening clouds, centred, flat clean background, no text, 1:1"
+  },
+  {
+    "id": 10,
+    "voice_id": "9XfYMbJVZqPHaQtYnTAO",
+    "highlight": "#B8E0FF",
+    "palette": "quiet grey-blue with warm window light",
+    "music": "solo piano",
+    "movements": [
+      "open",
+      "left",
+      "zoom"
+    ],
+    "frame": "parchment",
+    "persona": "comfort in grief and loneliness",
+    "start_topic": 46,
+    "logo_prompt": "an open book with light, circular channel emblem, gold rim, quiet grey-blue with warm window light, centred, flat clean background, no text, 1:1"
+  }
+]

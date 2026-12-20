@@ -1,0 +1,10 @@
+work/
+output/
+assets/
+handoff/handoff.html
+*.mp4
+*.mp3
+*.wav
+*.zip
+__pycache__/
+.env

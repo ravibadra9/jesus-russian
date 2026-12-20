@@ -1,0 +1,16 @@
+[
+  {"cue": "Дитя моё", "meaning": "Ruko, ye tumhare liye hai: aasman se roshni", "image": "scene_0.png",
+   "prompt": "dramatic sky with sun rays breaking through clouds"},
+  {"cue": "Ты улыбаешься", "meaning": "Shaam ko apne khayalon ke saath akela", "image": "scene_1.png",
+   "prompt": "an elderly woman sitting by a window in evening light, seen from behind"},
+  {"cue": "Но твоё сердце", "meaning": "Tumhara har aansu dikhta hai", "image": "sb_tear.png",
+   "prompt": "close-up of an elderly woman's face with eyes closed and a single tear on the cheek, lit by warm light"},
+  {"cue": "Ты не забыта", "meaning": "Tum surakshit ho, pyare ho: charwaha aur memna", "image": "sb_shepherd.png",
+   "prompt": "Jesus Christ as the Good Shepherd with a beard and white robe tenderly holding a lamb in his arms, golden sunset meadow"},
+  {"cue": "Положи руку", "meaning": "Dil par haath, lambi saans", "image": "sb_breathe.png",
+   "prompt": "a middle aged woman with eyes closed resting her hand on her chest, breathing calmly, soft dawn light by a window"},
+  {"cue": "Архангел Михаил", "meaning": "Michael ghar ki raksha karta hai", "image": "sb_michael.png",
+   "prompt": "Archangel Michael, a strong male warrior angel with short hair, golden armor, red cloak, large wings and a sword, standing guard behind a small house with lit windows at night"},
+  {"cue": "Если эта молитва", "meaning": "Dua me saath, Amen likho", "image": "scene_3.png",
+   "prompt": "close-up of folded hands in prayer beside a candle"}
+]
